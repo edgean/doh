@@ -20,5 +20,6 @@
     "UPSTREAM_FALLBACK": "https://cloudflare-dns.com/dns-query",
     "UPSTREAM_TIMEOUT_MS": "3000",
     "RATE_PER_MIN": "120"
-  }
+  },
+"routes": [{ "pattern": "doh.example.com", "custom_domain": true }]
 }

@@ -21,5 +21,4 @@
     "UPSTREAM_TIMEOUT_MS": "3000",
     "RATE_PER_MIN": "120"
   },
-"routes": [{ "pattern": "d.bej.cc.cd", "custom_domain": true }]
 }

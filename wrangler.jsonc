@@ -29,5 +29,6 @@
     // 但与 lib/doh.js 的配置项保持一致，两边环境变量表完全对齐。
     "CDN_TTL_MIN": "30",
     "CDN_TTL_MAX": "300"
-  }
+  },
+  "routes": [{ "pattern": "d.bej.cc.cd", "custom_domain": true }]
 }
